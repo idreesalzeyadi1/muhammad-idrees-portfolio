@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { db } from '../firebase'
 import { doc, getDoc, collection, getDocs, query, where } from 'firebase/firestore'
 import { ArrowLeft, Clock, Calendar, Tag, Twitter, Linkedin, Link2, MessageCircle, BookOpen } from 'lucide-react'
+import { usePageSeo } from '../hooks/usePageSeo'
 
 function renderContent(text = '') {
   const blocks = text.split(/\n\n+/)
@@ -121,6 +122,33 @@ function BlogDetail() {
   const [blog, setBlog] = useState(null)
   const [related, setRelated] = useState([])
   const [loading, setLoading] = useState(true)
+
+  usePageSeo({
+    title: blog ? `${blog.title} | Idrees Alzeyadi` : 'Blog Article | Idrees Alzeyadi',
+    description: blog?.subtitle || 'Read articles on web development, React, Firebase, and technology by Idrees Alzeyadi.',
+    path: blog ? `/blog/${encodeURIComponent(blog.id)}` : `/blog/${encodeURIComponent(id || '')}`,
+    type: blog ? 'article' : 'website',
+    image: blog?.coverImage,
+    structuredData: blog ? {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: blog.title,
+      description: blog.subtitle || '',
+      mainEntityOfPage: `https://www.idreesalzeyadi.online/blog/${encodeURIComponent(blog.id)}`,
+      author: {
+        '@type': 'Person',
+        name: 'Idrees Alzeyadi',
+        url: 'https://www.idreesalzeyadi.online/',
+      },
+      ...(blog.coverImage ? { image: blog.coverImage } : {}),
+      ...(blog.createdAt?.seconds
+        ? { datePublished: new Date(blog.createdAt.seconds * 1000).toISOString() }
+        : {}),
+      ...(blog.updatedAt?.seconds
+        ? { dateModified: new Date(blog.updatedAt.seconds * 1000).toISOString() }
+        : {}),
+    } : null,
+  })
 
   useEffect(() => {
     const fetchBlog = async () => {

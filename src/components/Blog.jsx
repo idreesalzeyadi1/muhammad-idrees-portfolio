@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import { db } from '../firebase'
 import { collection, getDocs, query, where } from 'firebase/firestore'
 import { Clock, Search, Tag, ArrowRight, Twitter, Linkedin, Link2, MessageCircle } from 'lucide-react'
+import { usePageSeo } from '../hooks/usePageSeo'
 
 const CATEGORIES = ['All', 'Web Dev', 'React', 'Firebase', 'Tips & Tricks', 'Career', 'Personal']
 
@@ -110,6 +111,12 @@ function BlogCard({ blog, index }) {
 }
 
 function Blog() {
+  usePageSeo({
+    title: 'Blog & Articles | Idrees Alzeyadi',
+    description: 'Articles and practical notes on web development, React, Firebase, SEO, and career lessons by Idrees Alzeyadi.',
+    path: '/blog',
+  })
+
   const [blogs, setBlogs] = useState([])
   const [loading, setLoading] = useState(true)
   const [search, setSearch] = useState('')
