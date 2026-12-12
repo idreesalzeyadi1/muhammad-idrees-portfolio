@@ -16,8 +16,8 @@ import { usePageSeo } from './hooks/usePageSeo'
 
 function Portfolio() {
   usePageSeo({
-    title: 'Idrees Alzeyadi | Web Developer',
-    description: 'Portfolio of Idrees Alzeyadi, web developer and SEO specialist based in Peshawar, Pakistan.',
+    title: 'Idrees Alzeyadi | Computer Science Teacher',
+    description: 'Computer Science Teacher and ICT Educator in Peshawar and Chitral, fluent in Pashto.',
     path: '/',
     structuredData: {
       '@context': 'https://schema.org',
@@ -25,7 +25,7 @@ function Portfolio() {
       name: 'Idrees Alzeyadi',
       url: 'https://www.idreesalzeyadi.online/',
       image: 'https://www.idreesalzeyadi.online/profile-pic.jpg',
-      jobTitle: 'Web Developer',
+      jobTitle: 'Computer Science Teacher',
     },
   })
 

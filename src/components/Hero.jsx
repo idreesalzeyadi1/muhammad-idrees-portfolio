@@ -39,7 +39,7 @@ function Hero() {
               className="inline-flex items-center gap-2 bg-dark-800/80 border border-dark-700 rounded-full px-4 py-2 mb-6"
             >
               <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
-              <span className="text-gray-400 text-sm">Available for Development & SEO Projects</span>
+              <span className="text-gray-400 text-sm">Available for Teaching & Computer Science Roles</span>
             </motion.div>
 
             {/* H1 SEO Target Title */}
