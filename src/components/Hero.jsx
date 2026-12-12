@@ -61,7 +61,7 @@ function Hero() {
               className="flex flex-wrap items-center gap-3 mb-6"
             >
               <span className="bg-primary-500/20 text-primary-400 px-4 py-2 rounded-lg font-semibold text-lg">
-                Web Developer in Peshawar
+                Computer Science Teacher in Peshawar
               </span>
               <span className="text-gray-500 text-2xl">•</span>
               <span className="bg-accent-gold/20 text-accent-gold px-4 py-2 rounded-lg font-semibold text-lg">
@@ -75,7 +75,7 @@ function Hero() {
               transition={{ delay: 0.5 }}
               className="text-gray-400 text-lg leading-relaxed mb-8 max-w-xl"
             >
-              Full-Stack Web Developer, SEO Expert, Digital Marketer, and ICT Educator based in Peshawar and Chitral, KP. Founder of RiseDigital Solutions, building modern React applications and empowering businesses with scalable online growth.
+              Computer Science Teacher and ICT Educator based in Peshawar and Chitral, KP. Founder of RiseDigital Solutions, teaching programming and technology skills while empowering students and businesses.
             </motion.p>
 
             <motion.div
@@ -241,7 +241,7 @@ function Hero() {
               <div className="relative w-28 h-28 mx-auto mb-4 rounded-full border-2 border-primary-500 p-1 bg-dark-900 overflow-hidden">
                 <img 
                   src="/profile-pic.jpg" 
-                  alt="Idrees Alzeyadi (Muhammad Idrees) - Web Developer Peshawar" 
+                  alt="Idrees Alzeyadi (Muhammad Idrees) - Computer Science Teacher Peshawar" 
                   className="w-full h-full object-cover rounded-full"
                   onError={(e) => {
                     e.target.src = "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&h=200"
@@ -250,10 +250,10 @@ function Hero() {
               </div>
 
               <h3 className="text-2xl font-bold text-white font-display mb-1">Idrees Alzeyadi</h3>
-              <p className="text-primary-400 font-medium text-sm mb-4">Muhammad Idrees | Web Developer & Founder RiseDigital Solutions</p>
+              <p className="text-primary-400 font-medium text-sm mb-4">Muhammad Idrees | Computer Science Teacher & Founder RiseDigital Solutions</p>
               
               <p className="text-gray-400 text-sm mb-6 leading-relaxed">
-                Full-Stack Web Developer, SEO Expert, and ICT Educator based in Peshawar & Chitral, Pakistan. CEO of RiseDigital Solutions.
+                Computer Science Teacher and ICT Educator based in Peshawar & Chitral, Pakistan. CEO of RiseDigital Solutions.
               </p>
 
               <div className="space-y-3 text-left mb-6 bg-dark-900/50 p-4 rounded-xl border border-dark-700">
