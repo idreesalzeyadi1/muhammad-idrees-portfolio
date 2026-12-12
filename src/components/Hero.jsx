@@ -114,7 +114,7 @@ function Hero() {
             >
               {[
                 { value: '3+', label: 'Years Experience' },
-                { value: '5+', label: 'Projects Completed' },
+                { value: '15+', label: 'Projects Completed' },
                 { value: '500+', label: 'Students Taught' },
               ].map((stat, index) => (
                 <div key={index}>
